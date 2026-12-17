@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nawara Nikkei · Sushi bar en Lince (prototipo)</title>
+<meta name="description" content="Sushi bar nikkei en Lince: makis, pokes, nigiris y barra libre de makis. Pide por WhatsApp o reserva tu mesa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/fondo.webp" media="(min-width: 721px)">
+<link rel="preload" as="image" href="img/daruma.webp">
+<link rel="icon" href="img/logo-rojo.webp">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="proto">Prototipo de propuesta hecho por JustFlow. No es la web oficial de Nawara Nikkei.</div>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="marca" href="#inicio" aria-label="Nawara Nikkei, inicio">
+      <img class="marca-logo" src="img/logo-rojo.webp" width="390" height="570" alt="">
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#carta">Carta</a>
+      <a href="#barra">Barra libre</a>
+      <a href="#ejecutivo">Menú ejecutivo</a>
+      <a href="#local">El local</a>
+      <a href="#reservas">Reservas</a>
+    </nav>
+    <button class="btn btn-rojo carrito-btn" type="button" data-abrir-carrito aria-label="Ver tu pedido">
+      Tu pedido <span class="cuenta" data-cuenta>0</span>
+    </button>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero" data-hero>
+    <div class="escena" aria-hidden="true">
+      <div class="capa fondo" data-prof="10"></div>
+      <div class="capa rayos" data-prof="4"></div>
+      <img class="capa pieza nube-a" src="img/p-nube.webp" alt="" data-prof="26">
+      <img class="capa pieza nube-b" src="img/p-nube.webp" alt="" data-prof="34">
+      <div class="capa luces solo-navidad"></div>
+      <img class="capa pieza colgante col-a solo-navidad" src="img/t-esfera.webp" alt="" data-prof="30">
+      <img class="capa pieza colgante col-b solo-navidad" src="img/t-campana.webp" alt="" data-prof="36">
+      <img class="capa pieza fuego fu-a solo-anionuevo" src="img/t-fuego-oro.webp" alt="" data-prof="8">
+      <img class="capa pieza fuego fu-b solo-anionuevo" src="img/t-fuego-coral.webp" alt="" data-prof="8">
+      <img class="capa pieza fuego fu-c solo-anionuevo" src="img/t-fuego-oro.webp" alt="" data-prof="8">
+      <img class="capa pieza fuego fu-d solo-anionuevo" src="img/t-fuego-coral.webp" alt="" data-prof="8">
+      <img class="capa pieza kado kado-a solo-anionuevo" src="img/t-kadomatsu.webp" alt="" data-prof="22">
+      <img class="capa pieza kado kado-b solo-anionuevo" src="img/t-kadomatsu.webp" alt="" data-prof="22">
+      <div class="capa daruma-caja" data-prof="18">
+        <img class="daruma" src="img/daruma.webp" width="1014" height="1100" alt="">
+      </div>
+      <img class="capa pieza flota maki" src="img/p-maki.webp" alt="" data-prof="40">
+      <img class="capa pieza flota nigiri" src="img/p-nigiri.webp" alt="" data-prof="46">
+      <img class="capa pieza flota gyoza" src="img/p-gyoza.webp" alt="" data-prof="38">
+      <img class="capa pieza nube-c" src="img/p-nube.webp" alt="" data-prof="52">
+      <div class="petalos" data-petalos></div>
+    </div>
+    <div class="hero-banda">
+      <div class="wrap hero-in">
+        <h1>Sabor que prende tus sentidos</h1>
+        <p class="hero-sub">Sushi bar nikkei en Lince: makis, pokes, nigiris y barra libre.</p>
+        <div class="acciones">
+          <a class="btn btn-rojo" href="#carta">Ver la carta y pedir</a>
+          <a class="btn btn-linea" href="#reservas">Reservar mesa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="navidad">
+    <div class="wrap navidad-in">
+      <img class="farol-mini mece solo-navidad" src="img/t-campana.webp" width="70" height="84" alt="">
+      <img class="farol-mini mece solo-anionuevo" src="img/t-sobre.webp" width="62" height="100" alt="">
+      <p class="solo-navidad"><strong>Cenas de Navidad en grupo.</strong> Separa tu mesa con tiempo, que diciembre se llena.</p>
+      <p class="solo-anionuevo"><strong>Recibe el Año Nuevo en Nawara.</strong> Separa tu mesa para la última cena del año.</p>
+      <a class="btn btn-crema" href="#reservas" data-motivo="Cena de Navidad / Año Nuevo">Separar mesa</a>
+    </div>
+  </section>
+
+  <section class="ejecutivo" id="ejecutivo">
+    <div class="wrap ejecutivo-in">
+      <img class="ejecutivo-arte revela" src="img/p-poke.webp" width="511" height="430" alt="Ilustración de un poke bowl">
+      <div>
+        <h2>Menú ejecutivo</h2>
+        <p>Entrada, fondo y bebida para tu hora de almuerzo.</p>
+        <p class="precio-grande"><span>S/</span>29.90</p>
+        <a class="btn btn-rojo" href="#" data-wsp="Hola Nawara, quiero el menú ejecutivo de hoy. ¿Qué opciones tienen?">Ver opciones de hoy</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="barra" id="barra">
+    <div class="wrap">
+      <div class="seccion-cab">
+        <h2>Barra libre de makis</h2>
+        <p>Dos horas de makis desde tu primera orden. Elige tu modalidad.</p>
+      </div>
+    </div>
+    <div class="kaiten" aria-hidden="true"><div class="faja" data-faja></div></div>
+    <div class="wrap">
+      <div class="planes">
+        <article class="plan revela">
+          <h3>Clásica</h3>
+          <p>Makis ilimitados y una bebida: agua o gaseosa.</p>
+          <ul class="incluye">
+            <li>Más de 20 sabores de makis</li>
+            <li>1 bebida</li>
+          </ul>
+          <a class="btn btn-rojo" href="#" data-wsp="Hola Nawara, quiero información de la barra libre clásica (precio y disponibilidad).">Consultar precio</a>
+        </article>
+        <article class="plan plan-fuerte revela">
+          <h3>Premium</h3>
+          <p>Makis, entradas y poke bowls ilimitados, una bebida y una bola de helado.</p>
+          <ul class="incluye">
+            <li>Makis, entradas y poke bowls</li>
+            <li>1 bebida y 1 bola de helado</li>
+          </ul>
+          <a class="btn btn-crema" href="#" data-wsp="Hola Nawara, quiero información de la barra libre premium (precio y disponibilidad).">Consultar precio</a>
+        </article>
+        <details class="reglas">
+          <summary>Cómo funciona</summary>
+          <ul>
+            <li>La barra libre es personal: si en la mesa hay más de una persona, todos la toman en la misma modalidad.</li>
+            <li>Dura 2 horas desde la primera orden.</li>
+            <li>Lo que pidas se consume completo. Si sobra, se cobra S/ 3 por rollo de maki, S/ 5 por sushi sándwich, bowl o yakimeshi, y S/ 2 por pieza de chicken finger o ebi furai.</li>
+            <li>Los niños desde los 4 años consumen barra libre.</li>
+            <li>Incluye una bebida; las demás se cobran a precio de carta.</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="carta" id="carta">
+    <div class="wrap">
+      <div class="seccion-cab">
+        <h2>La carta</h2>
+        <p>Arma tu pedido y te lo enviamos por WhatsApp para confirmar.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Categorías de la carta" data-tabs></div>
+      <div class="carta-cuerpo">
+        <img class="carta-arte" data-carta-arte src="img/p-gyoza.webp" width="520" height="392" alt="">
+        <div class="platos" data-platos></div>
+      </div>
+      <p class="nota">Precios de la carta 2026 de Nawara. Sashimis y nigiris según disponibilidad del día.</p>
+    </div>
+  </section>
+
+  <section class="local" id="local">
+    <div class="wrap local-in">
+      <div class="local-fotos">
+        <figure class="foto revela"><img src="img/ig-salon.webp" width="277" height="375" alt="Salón de Nawara con mural de flores de cerezo y mesas de madera"></figure>
+        <figure class="foto revela"><img src="img/ig-fachada.webp" width="277" height="375" alt="Fachada del nuevo local de Nawara Nikkei"></figure>
+        <figure class="foto revela"><img src="img/ig-mesa.webp" width="278" height="375" alt="Nigiris de salmón, makis y gyozas servidos en la mesa"></figure>
+      </div>
+      <div class="local-txt">
+        <h2>Nuestro nuevo local</h2>
+        <p>Jr. José de la Torre Ugarte 444, Lince.</p>
+        <dl class="datos">
+          <div><dt>Horario</dt><dd>12:30 p. m. a 10 p. m.</dd></div>
+          <div><dt>Pedidos</dt><dd>WhatsApp 994 156 059</dd></div>
+          <div><dt>Google</dt><dd>4,6 con 177 reseñas</dd></div>
+        </dl>
+        <div class="acciones">
+          <a class="btn btn-rojo" href="https://www.google.com/maps/search/?api=1&amp;query=Nawara+Nikkei+Jr+Jose+de+la+Torre+Ugarte+Lince" target="_blank" rel="noopener">Cómo llegar</a>
+          <a class="btn btn-crema" href="#" data-wsp="Hola Nawara, tengo una consulta.">Escribir por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reservas" id="reservas">
+    <img class="farol-res f1 mece" src="img/p-farol.webp" width="354" height="520" alt="">
+    <img class="farol-res f2 mece" src="img/p-farol.webp" width="354" height="520" alt="">
+    <div class="wrap reservas-in">
+      <div class="seccion-cab">
+        <h2>Reserva tu mesa</h2>
+        <p>Cumpleaños, cena de equipo o barra libre con los patas. Te confirmamos por WhatsApp.</p>
+      </div>
+      <form class="form" data-reserva>
+        <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+        <label>Personas<input name="personas" type="number" min="1" max="40" value="4" inputmode="numeric" required></label>
+        <label>Fecha<input name="fecha" type="date" required></label>
+        <label>Hora<input name="hora" type="time" min="12:30" max="21:30" value="20:00" required></label>
+        <label class="ancho">Motivo
+          <select name="motivo">
+            <option>Comida o cena</option>
+            <option>Barra libre de makis</option>
+            <option>Cumpleaños</option>
+            <option>Cena de Navidad / Año Nuevo</option>
+            <option>Reunión de trabajo</option>
+          </select>
+        </label>
+        <button class="btn btn-rojo ancho" type="submit">Reservar por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+  <section class="chef" id="chef">
+    <div class="wrap chef-in">
+      <figure class="chef-foto revela">
+        <img src="img/darwin.webp" width="421" height="675" alt="Darwin, chef de Nawara Nikkei, frente al nuevo local">
+        <img class="chef-sello" src="img/p-sakura.webp" width="431" height="405" alt="">
+      </figure>
+      <div class="chef-txt">
+        <h2>Detrás de la barra: Darwin</h2>
+        <p>Chef de Nawara. Cocina sushi nikkei y comparte su técnica y sus recetas en redes.</p>
+        <ul class="redes">
+          <li><a href="https://www.tiktok.com/@darwin.cocina" target="_blank" rel="noopener"><span class="red-cifra">61 mil</span><span>en TikTok</span></a></li>
+          <li><a href="https://www.youtube.com/@Darwin.cocina" target="_blank" rel="noopener"><span class="red-cifra">14 mil</span><span>en YouTube</span></a></li>
+          <li><a href="https://www.instagram.com/_darwincocina/" target="_blank" rel="noopener"><span class="red-cifra">13,6 mil</span><span>en Instagram</span></a></li>
+        </ul>
+        <div class="acciones">
+          <a class="btn btn-rojo" href="https://www.instagram.com/_darwincocina/" target="_blank" rel="noopener">Seguir a @_darwincocina</a>
+          <a class="btn btn-crema" href="https://www.tiktok.com/@darwin.cocina" target="_blank" rel="noopener">TikTok</a>
+          <a class="btn btn-crema" href="https://www.youtube.com/@Darwin.cocina" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="wrap pie-in">
+    <img class="pie-logo" src="img/logo-crema.webp" width="390" height="570" alt="Nawara Nikkei">
+    <div>
+      <p class="pie-marca">Nawara Nikkei</p>
+      <p class="pie-chico">Sabor que prende tus sentidos. Jr. José de la Torre Ugarte 444, Lince.</p>
+    </div>
+    <nav aria-label="Redes">
+      <a href="https://www.instagram.com/nawara.nikkei/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/Nawara.nikkei" target="_blank" rel="noopener">Facebook</a>
+      <a href="#" data-wsp="Hola Nawara">WhatsApp</a>
+    </nav>
+    <p class="pie-credito">Prototipo hecho por JustFlow. Fotos del local: Instagram de Nawara.</p>
+  </div>
+</footer>
+
+<aside class="carrito" data-carrito aria-label="Tu pedido" hidden>
+  <div class="carrito-cab">
+    <h2>Tu pedido</h2>
+    <button class="x" type="button" data-cerrar-carrito aria-label="Cerrar">×</button>
+  </div>
+  <div class="carrito-lista" data-lista></div>
+  <form class="carrito-form" data-envio>
+    <fieldset class="modo">
+      <legend>¿Cómo lo quieres?</legend>
+      <label><input type="radio" name="modo" value="Recojo en tienda" checked> Recojo en el local</label>
+      <label><input type="radio" name="modo" value="Delivery"> Delivery</label>
+    </fieldset>
+    <label>Tu nombre<input name="nombre" autocomplete="name" required></label>
+    <label data-dir hidden>Dirección y distrito<input name="direccion" autocomplete="street-address"></label>
+    <p class="total">Total <strong data-total>S/ 0.00</strong></p>
+    <button class="btn btn-rojo" type="submit">Enviar pedido por WhatsApp</button>
+    <p class="nota">El delivery se coordina por WhatsApp según tu zona.</p>
+  </form>
+</aside>
+<div class="velo" data-velo hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
