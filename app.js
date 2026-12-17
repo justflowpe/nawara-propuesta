@@ -89,6 +89,11 @@
   var tema = (q === 'navidad' || q === 'anionuevo' || q === 'normal') ? q :
     (m === 11 && d <= 26) ? 'navidad' : ((m === 11 && d >= 27) || (m === 0 && d <= 6)) ? 'anionuevo' : 'normal';
   document.documentElement.setAttribute('data-tema', tema);
+  Array.prototype.forEach.call(document.querySelectorAll('.tsw button'), function (b) {
+    var on = b.getAttribute('data-t') === tema;
+    b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.addEventListener('click', function () { location.href = location.pathname + '?tema=' + b.getAttribute('data-t') + location.hash; });
+  });
   if (tema === 'navidad') { var dn = document.querySelector('.daruma'); if (dn) dn.src = 'img/daruma-navidad.webp'; }
 
   // Enlaces de WhatsApp
